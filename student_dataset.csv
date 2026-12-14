@@ -1,0 +1,11 @@
+StudentID,Department,Study_Hours,Attendance,Marks
+1,CSE,5,90,85
+2,ECE,3,75,65
+3,MECH,4,80,72
+4,CSE,6,95,92
+5,ECE,2,60,55
+6,MECH,3,70,62
+7,CSE,7,98,95
+8,ECE,4,85,78
+9,MECH,5,90,82
+10,CSE,2,65,58
