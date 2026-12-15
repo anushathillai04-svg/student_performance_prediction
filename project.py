@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 
 # Load dataset
-df = pd.read_csv("student_dataset.csv")
+df = pd.read_csv("stu_perform_dset.csv")
 
 # Display dataset
 print("Student Performance Dataset")
